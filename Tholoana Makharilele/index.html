@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Joy in A Box — Premium home décor and lifestyle products. Elevate your living spaces with curated collections." />
+  <title>Joy in A Box | Luxury Home Décor</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎁</text></svg>">
+</head>
+<body>
+
+<!-- ANNOUNCEMENT BAR -->
+<div class="announcement-bar">
+  ✦ Free Delivery on Orders Over M500 &nbsp;|&nbsp; New Collection: Tranquil Spaces ✦
+</div>
+
+<!-- HEADER -->
+<header>
+  <div class="header-top">
+    <!-- LEFT: Hamburger (mobile) / empty (desktop) -->
+    <div class="header-left">
+      <button class="hamburger" id="hamburger" aria-label="Open Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <!-- CENTER: Logo -->
+    <div class="logo-center">
+      <a href="index.html">
+        <span class="logo-main">Joy in A Box</span>
+        <span class="logo-sub">Home Décor &amp; Lifestyle</span>
+      </a>
+    </div>
+
+    <!-- RIGHT: Icons -->
+    <div class="header-icons">
+      <button class="icon-btn" aria-label="My Account" title="Account">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+      </button>
+      <button class="icon-btn" aria-label="Favourites" title="Favourites">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+      </button>
+      <button class="icon-btn" aria-label="Shopping Cart" title="Cart" style="position:relative;">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+        <span class="cart-count">3</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- NAVIGATION -->
+  <nav>
+    <div class="nav-inner">
+      <div class="nav-item">
+        <a href="index.html" class="nav-link active">Home</a>
+      </div>
+      <div class="nav-item">
+        <a href="decor.html" class="nav-link">
+          Décor
+          <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+        </a>
+        <div class="dropdown">
+          <a href="decor.html#living">Living Room</a>
+          <a href="decor.html#bedroom">Bedroom</a>
+          <a href="decor.html#kitchen">Kitchen &amp; Dining</a>
+          <a href="decor.html#outdoor">Outdoor</a>
+          <a href="decor.html#lighting">Lighting</a>
+          <a href="decor.html#art">Wall Art</a>
+        </div>
+      </div>
+      <div class="nav-item">
+        <a href="made-to-order.html" class="nav-link">
+          Made-To-Order
+          <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+        </a>
+        <div class="dropdown">
+          <a href="made-to-order.html#custom-furniture">Custom Furniture</a>
+          <a href="made-to-order.html#fabric">Custom Fabric</a>
+          <a href="made-to-order.html#wall-art">Bespoke Wall Art</a>
+          <a href="made-to-order.html#gift-sets">Gift Sets</a>
+        </div>
+      </div>
+      <div class="nav-item">
+        <a href="fluff-snuggles.html" class="nav-link">
+          Fluff &amp; Snuggles
+          <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+        </a>
+        <div class="dropdown">
+          <a href="fluff-snuggles.html#throws">Throws &amp; Blankets</a>
+          <a href="fluff-snuggles.html#cushions">Cushions &amp; Pillows</a>
+          <a href="fluff-snuggles.html#rugs">Rugs &amp; Mats</a>
+          <a href="fluff-snuggles.html#bedding">Bedding</a>
+        </div>
+      </div>
+      <div class="nav-item">
+        <a href="contact.html" class="nav-link">About &amp; Contact</a>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <button class="mobile-close" id="mobileClose">✕</button>
+  <a href="index.html" class="nav-link">Home</a>
+  <a href="decor.html" class="nav-link">Décor</a>
+  <a href="made-to-order.html" class="nav-link">Made-To-Order</a>
+  <a href="fluff-snuggles.html" class="nav-link">Fluff &amp; Snuggles</a>
+  <a href="contact.html" class="nav-link">About &amp; Contact</a>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-content">
+    <span class="section-label animate-in">New Collection — 2025</span>
+    <h1 class="animate-in delay-1">
+      Bring <em>Joy</em><br>Into Every<br>Motion
+    </h1>
+    <p class="animate-in delay-2">Thoughtfully curated home décor that transforms spaces into sanctuaries. Premium quality, timeless style.</p>
+    <div class="hero-buttons animate-in delay-3">
+      <a href="decor.html" class="btn btn-primary">Shop Collections</a>
+      <a href="made-to-order.html" class="btn btn-outline">Bespoke Orders</a>
+    </div>
+  </div>
+  <div class="hero-image">
+    <img src="Lux.jpg"
+         alt="Luxury living room with beautiful home décor" loading="lazy" />
+    <div class="hero-badge">New ✦ In ✦ Stock ✦ 2025</div>
+  </div>
+</section>
+
+<!-- FEATURED CATEGORIES -->
+<section class="featured-categories">
+  <div class="section-header">
+    <span class="section-label">Our World</span>
+    <h2>Shop by Category</h2>
+    <div class="divider"></div>
+    <p>From statement furniture to delicate accents — discover pieces that tell your story.</p>
+  </div>
+
+  <div class="categories-grid">
+    <!-- Large Card -->
+    <div class="cat-card">
+      <img src="living room.jpg" alt="Living Room Décor" loading="lazy" />
+      <div class="cat-overlay">
+        <h3>Living Room</h3>
+        <p>Furniture, accents &amp; art</p>
+        <a href="decor.html#living" class="cat-link">Explore →</a>
+      </div>
+    </div>
+    <!-- Small Cards -->
+    <div class="cat-card">
+      <img src="bet room.jpg" alt="Bedroom Collection" loading="lazy" />
+      <div class="cat-overlay">
+        <h3>Bedroom</h3>
+        <p>Sleep in luxury</p>
+        <a href="decor.html#bedroom" class="cat-link">Explore →</a>
+      </div>
+    </div>
+    <div class="cat-card">
+      <img src="https://images.unsplash.com/photo-1616046229478-9901c5536a45?w=500&q=80" alt="Fluff and Snuggles" loading="lazy" />
+      <div class="cat-overlay">
+        <h3>Fluff &amp; Snuggles</h3>
+        <p>Throws, cushions &amp; more</p>
+        <a href="fluff-snuggles.html" class="cat-link">Explore →</a>
+      </div>
+    </div>
+    <div class="cat-card">
+      <img src="kitchin.jpg" alt="Kitchen Décor" loading="lazy" />
+      <div class="cat-overlay">
+        <h3>Kitchen &amp; Dining</h3>
+        <p>Beautiful tablescapes</p>
+        <a href="decor.html#kitchen" class="cat-link">Explore →</a>
+      </div>
+    </div>
+    <div class="cat-card">
+      <img src="https://images.unsplash.com/photo-1567016432779-094069958ea5?w=500&q=80" alt="Made to Order" loading="lazy" />
+      <div class="cat-overlay">
+        <h3>Made-To-Order</h3>
+        <p>Bespoke creations for you</p>
+        <a href="made-to-order.html" class="cat-link">Explore →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURED PRODUCTS -->
+<section class="products-section">
+  <div class="section-header">
+    <span class="section-label">Handpicked for You</span>
+    <h2>Bestsellers</h2>
+    <div class="divider"></div>
+    <p>Our most-loved pieces, chosen by our community of home lovers.</p>
+  </div>
+
+  <div class="products-grid">
+    <!-- Product 1 -->
+    <article class="product-card">
+      <div class="product-img">
+        <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?w=400&q=80" alt="Linen Throw Pillow" loading="lazy" />
+        <span class="product-badge">New</span>
+        <div class="product-actions">
+          <button class="action-btn" aria-label="Add to Favourites">♡</button>
+          <button class="action-btn" aria-label="Quick View">◎</button>
+        </div>
+      </div>
+      <div class="product-info">
+        <span class="category-tag">Fluff &amp; Snuggles</span>
+        <h4>Velvet Cloud Cushion</h4>
+        <div class="product-price">
+          <span class="price-current">M 280</span>
+        </div>
+      </div>
+    </article>
+
+    <!-- Product 2 -->
+    <article class="product-card">
+      <div class="product-img">
+        <img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?w=400&q=80" alt="Ceramic Vase" loading="lazy" />
+        <span class="product-badge">Sale</span>
+        <div class="product-actions">
+          <button class="action-btn" aria-label="Add to Favourites">♡</button>
+          <button class="action-btn" aria-label="Quick View">◎</button>
+        </div>
+      </div>
+      <div class="product-info">
+        <span class="category-tag">Décor Accents</span>
+        <h4>Artisan Ceramic Vase</h4>
+        <div class="product-price">
+          <span class="price-current">M 450</span>
+          <span class="price-old">M 600</span>
+        </div>
+      </div>
+    </article>
+
+    <!-- Product 3 -->
+    <article class="product-card">
+      <div class="product-img">
+        <img src="https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?w=400&q=80" alt="Woven Throw Blanket" loading="lazy" />
+        <div class="product-actions">
+          <button class="action-btn" aria-label="Add to Favourites">♡</button>
+          <button class="action-btn" aria-label="Quick View">◎</button>
+        </div>
+      </div>
+      <div class="product-info">
+        <span class="category-tag">Fluff &amp; Snuggles</span>
+        <h4>Woven Merino Throw</h4>
+        <div class="product-price">
+          <span class="price-current">M 890</span>
+        </div>
+      </div>
+    </article>
+
+    <!-- Product 4 -->
+    <article class="product-card">
+      <div class="product-img">
+        <img src="wood.jpg" alt="Wooden Candle Holder" loading="lazy" />
+        <span class="product-badge">Trending</span>
+        <div class="product-actions">
+          <button class="action-btn" aria-label="Add to Favourites">♡</button>
+          <button class="action-btn" aria-label="Quick View">◎</button>
+        </div>
+      </div>
+      <div class="product-info">
+        <span class="category-tag">Lighting &amp; Candles</span>
+        <h4>Carved Wood Candle Set</h4>
+        <div class="product-price">
+          <span class="price-current">M 340</span>
+        </div>
+      </div>
+    </article>
+  </div>
+
+  <div style="text-align:center; margin-top:44px;">
+    <a href="decor.html" class="btn btn-outline">View All Products</a>
+  </div>
+</section>
+
+<!-- PROMO BANNER -->
+<section class="promo-banner">
+  <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=1400&q=80" alt="Interior design inspiration" loading="lazy" />
+  <div class="promo-banner-bg"></div>
+  <div class="promo-banner-content">
+    <span class="section-label">Made-To-Order</span>
+    <h2>Something Uniquely <em>Yours</em></h2>
+    <p>Can't find the perfect piece? We craft bespoke home décor tailored to your vision, your space, and your soul.</p>
+    <a href="made-to-order.html" class="btn btn-gold">Start Your Order</a>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials">
+  <div class="section-header">
+    <span class="section-label">What People Say</span>
+    <h2>Loved by Our Community</h2>
+    <div class="divider"></div>
+  </div>
+
+  <div class="testimonials-grid">
+    <div class="testimonial-card">
+      <div class="stars">★★★★★</div>
+      <p>"My living room has been completely transformed. Every piece from Joy in A Box feels intentional and luxurious. I get compliments every time someone visits."</p>
+      <div class="reviewer">
+        <div class="reviewer-avatar">L</div>
+        <div>
+          <div class="reviewer-name">Thabo Mosa</div>
+          <div class="reviewer-loc">Maseru, Lesotho</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="testimonial-card">
+      <div class="stars">★★★★★</div>
+      <p>"The made-to-order throw blanket I commissioned exceeded every expectation. The quality, the colour, the texture — absolutely perfect for my bedroom."</p>
+      <div class="reviewer">
+        <div class="reviewer-avatar">T</div>
+        <div>
+          <div class="reviewer-name">Relebohile Semase</div>
+          <div class="reviewer-loc">SA</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="testimonial-card">
+      <div class="stars">★★★★★</div>
+      <p>"Fast delivery, beautiful packaging, and the cushions are even better in person. Joy in A Box is my go-to for all home décor gifting now."</p>
+      <div class="reviewer">
+        <div class="reviewer-avatar">P</div>
+        <div>
+          <div class="reviewer-name">Palesa Mokhele</div>
+          <div class="reviewer-loc">Bloemfontein, SA</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INSTAGRAM GALLERY -->
+<section class="gallery-section">
+  <div class="section-header">
+    <span class="section-label">@joyinabox</span>
+    <h2>Follow Our Journey</h2>
+  </div>
+  <div class="gallery-grid">
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=300&q=80" alt="Gallery" loading="lazy" />
+      <div class="gallery-overlay">📷</div>
+    </div>
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1616046229478-9901c5536a45?w=300&q=80" alt="Gallery" loading="lazy" />
+      <div class="gallery-overlay">📷</div>
+    </div>
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?w=300&q=80" alt="Gallery" loading="lazy" />
+      <div class="gallery-overlay">📷</div>
+    </div>
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1540518614846-7eded433c457?w=300&q=80" alt="Gallery" loading="lazy" />
+      <div class="gallery-overlay">📷</div>
+    </div>
+    <div class="gallery-item">
+      <img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?w=300&q=80" alt="Gallery" loading="lazy" />
+      <div class="gallery-overlay">📷</div>
+    </div>
+  </div>
+</section>
+
+<!-- NEWSLETTER -->
+<section class="newsletter">
+  <span class="section-label" style="color:var(--gold);">Stay in the Loop</span>
+  <h2>Join the Joy Community</h2>
+  <p>New arrivals, styling tips, and exclusive offers — straight to your inbox.</p>
+  <div class="newsletter-form">
+    <input type="email" placeholder="Your email address" aria-label="Email address" />
+    <button type="button">Subscribe</button>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <span class="logo-main">Joy in A Box</span>
+      <span class="logo-sub">Home Décor &amp; Lifestyle</span>
+      <p>Bringing joy into every corner of your home. Premium, thoughtfully crafted décor inspired by Basotho beauty and modern elegance.</p>
+      <div class="social-links">
+        <a href="#" class="social-link" aria-label="Instagram">📷</a>
+        <a href="#" class="social-link" aria-label="Facebook">f</a>
+        <a href="#" class="social-link" aria-label="Pinterest">P</a>
+        <a href="#" class="social-link" aria-label="TikTok">T</a>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h4>Shop</h4>
+      <ul>
+        <li><a href="decor.html">Home Décor</a></li>
+        <li><a href="fluff-snuggles.html">Fluff &amp; Snuggles</a></li>
+        <li><a href="made-to-order.html">Made-To-Order</a></li>
+        <li><a href="decor.html#new">New Arrivals</a></li>
+        <li><a href="decor.html#sale">Sale</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col footer-contact">
+      <h4>Contact</h4>
+      <p>📍Maseru 100, Lesotho</p>
+      <p>📞 +266 5634 6784</p>
+      <p>✉️ tholoana@gmail.com</p>
+      <p>🕐 Mon–Sat: 9am – 6pm</p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Help</h4>
+      <ul>
+        <li><a href="contact.html">About Us</a></li>
+        <li><a href="contact.html#contact">Contact Us</a></li>
+        <li><a href="#">Shipping Policy</a></li>
+        <li><a href="#">Returns &amp; Exchanges</a></li>
+        <li><a href="#">FAQs</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 Joy in A Box. All Rights Reserved.</p>
+    <div class="footer-payments">
+      <span class="payment-badge">Visa</span>
+      <span class="payment-badge">Mastercard</span>
+      <span class="payment-badge">EFT</span>
+      <span class="payment-badge">M-Pesa</span>
+    </div>
+  </div>
+</footer>
+
+<!-- FLOATING BUTTONS -->
+<div class="float-buttons">
+  <button class="float-btn float-totop" id="scrollTop" title="Back to Top" aria-label="Scroll to top">
+    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+</div>
+
+<script>
+  // Scroll to top
+  document.getElementById('scrollTop').addEventListener('click', () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  // Mobile menu
+  const hamburger = document.getElementById('hamburger');
+  const mobileMenu = document.getElementById('mobileMenu');
+  const mobileClose = document.getElementById('mobileClose');
+
+  hamburger.addEventListener('click', () => mobileMenu.classList.add('open'));
+  mobileClose.addEventListener('click', () => mobileMenu.classList.remove('open'));
+
+  // Header scroll effect
+  const header = document.querySelector('header');
+  window.addEventListener('scroll', () => {
+    header.style.boxShadow = window.scrollY > 60 ? '0 4px 30px rgba(0,0,0,0.1)' : 'none';
+  });
+</script>
+
+</body>
+</html>

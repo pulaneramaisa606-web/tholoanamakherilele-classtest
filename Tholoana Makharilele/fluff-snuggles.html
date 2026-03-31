@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Shop Joy in A Box Fluff & Snuggles — premium throws, blankets, cushions, rugs, and bedding for the coziest home." />
+  <title>Fluff &amp; Snuggles | Joy in A Box</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎁</text></svg>">
+  <style>
+    .fluff-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:24px; max-width:1400px; margin:0 auto; }
+    @media(max-width:900px){ .fluff-grid { grid-template-columns:repeat(2,1fr); } }
+    @media(max-width:500px){ .fluff-grid { grid-template-columns:1fr; } }
+    .cozy-banner { background:linear-gradient(135deg, #3d2b1f 0%, #6b3a2a 100%); padding:80px 5%; display:grid; grid-template-columns:1fr 1fr; gap:60px; align-items:center; }
+    @media(max-width:700px){ .cozy-banner { grid-template-columns:1fr; } }
+  </style>
+</head>
+<body>
+
+<div class="announcement-bar">
+  ✦ Free Delivery on Orders Over M500 &nbsp;|&nbsp; New Arrivals: Cloud Collection 🌥️ ✦
+</div>
+
+<header>
+  <div class="header-top">
+    <div class="header-left">
+      <button class="hamburger" id="hamburger" aria-label="Open Menu"><span></span><span></span><span></span></button>
+    </div>
+    <div class="logo-center">
+      <a href="index.html">
+        <span class="logo-main">Joy in A Box</span>
+        <span class="logo-sub">Home Décor &amp; Lifestyle</span>
+      </a>
+    </div>
+    <div class="header-icons">
+      <button class="icon-btn" aria-label="Account"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></button>
+      <button class="icon-btn" aria-label="Favourites"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></button>
+      <button class="icon-btn" aria-label="Cart" style="position:relative;"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg><span class="cart-count">3</span></button>
+    </div>
+  </div>
+  <nav>
+    <div class="nav-inner">
+      <div class="nav-item"><a href="index.html" class="nav-link">Home</a></div>
+      <div class="nav-item">
+        <a href="decor.html" class="nav-link">Décor <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></a>
+        <div class="dropdown">
+          <a href="decor.html#living">Living Room</a>
+          <a href="decor.html#bedroom">Bedroom</a>
+          <a href="decor.html#kitchen">Kitchen &amp; Dining</a>
+          <a href="decor.html#lighting">Lighting</a>
+          <a href="decor.html#art">Wall Art</a>
+        </div>
+      </div>
+      <div class="nav-item">
+        <a href="made-to-order.html" class="nav-link">Made-To-Order <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></a>
+        <div class="dropdown">
+          <a href="made-to-order.html#custom-furniture">Custom Furniture</a>
+          <a href="made-to-order.html#fabric">Custom Fabric</a>
+          <a href="made-to-order.html#wall-art">Bespoke Wall Art</a>
+          <a href="made-to-order.html#gift-sets">Gift Sets</a>
+        </div>
+      </div>
+      <div class="nav-item">
+        <a href="fluff-snuggles.html" class="nav-link active">Fluff &amp; Snuggles <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg></a>
+        <div class="dropdown">
+          <a href="#throws">Throws &amp; Blankets</a>
+          <a href="#cushions">Cushions &amp; Pillows</a>
+          <a href="#rugs">Rugs &amp; Mats</a>
+          <a href="#bedding">Bedding</a>
+        </div>
+      </div>
+      <div class="nav-item"><a href="contact.html" class="nav-link">About &amp; Contact</a></div>
+    </div>
+  </nav>
+</header>
+
+<div class="mobile-menu" id="mobileMenu">
+  <button class="mobile-close" id="mobileClose">✕</button>
+  <a href="index.html" class="nav-link">Home</a>
+  <a href="decor.html" class="nav-link">Décor</a>
+  <a href="made-to-order.html" class="nav-link">Made-To-Order</a>
+  <a href="fluff-snuggles.html" class="nav-link">Fluff &amp; Snuggles</a>
+  <a href="contact.html" class="nav-link">About &amp; Contact</a>
+</div>
+
+<!-- PAGE HERO -->
+<section class="page-hero" style="background:linear-gradient(135deg, #fdf4ed 0%, #f5e6d8 100%);">
+  <div class="breadcrumb">
+    <a href="index.html">Home</a> <span>›</span> Fluff &amp; Snuggles
+  </div>
+  <span class="section-label">Softness, Redefined</span>
+  <h1>Fluff &amp; Snuggles</h1>
+  <div class="divider"></div>
+  <p>Wrap yourself in comfort. Our collection of throws, cushions, rugs, and bedding are crafted to transform any space into your personal sanctuary.</p>
+
+  <!-- Category Pills -->
+  <div class="fluff-categories">
+    <a href="#throws" class="fluff-cat-pill">🧣 Throws &amp; Blankets</a>
+    <a href="#cushions" class="fluff-cat-pill">🛋️ Cushions &amp; Pillows</a>
+    <a href="#rugs" class="fluff-cat-pill">🪞 Rugs &amp; Mats</a>
+    <a href="#bedding" class="fluff-cat-pill">🛏️ Bedding</a>
+  </div>
+</section>
+
+<!-- THROWS SECTION -->
+<section style="padding:var(--section-pad); background:var(--warm-white);" id="throws">
+  <div class="section-header">
+    <span class="section-label">New Arrivals</span>
+    <h2>Throws &amp; Blankets</h2>
+    <div class="divider"></div>
+    <p>Wrap up in luxury. Woven from the finest natural fibres for unmatched softness and warmth.</p>
+  </div>
+
+  <div class="fluff-grid">
+    <article class="product-card">
+      <div class="product-img">
+        <img src="https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?w=400&q=80" alt="Merino Throw" loading="lazy" />
+        <span class="product-badge">New</span>
+        <div class="product-actions">
+          <button class="action-btn" aria-label="Favourite">♡</button>
+          <button class="action-btn" aria-label="View">◎</button>
+        </div>
+      </div>
+      <div class="product-info">
+        <span class="category-tag">Throws</span>
+        <h4>Woven Merino Throw</h4>
+        <div class="product-price"><span class="price-current">M 890</span></div>
+      </div>
+    </article>
+
+    <article class="product-card">
+      <div class="product-img">
+        <img src="https://images.unsplash.com/photo-1527049055226-b4f5b0a5b3c5?w=400&q=80" alt="Cotton Blanket" loading="lazy" style="object-position:center;" />
+        <div class="product-actions">
+          <button class="action-btn" aria-label="Favourite">♡</button>
+          <button class="action-btn" aria-label="View">◎</button>
+        </div>
+      </div>
+      <div class="product-info">
+        <span class="category-tag">Blankets</span>
+        <h4>Chunky Knit Cotton Blanket</h4>
+        <div class="product-price">
+          <span class="price-current">M 650</span>
+          <span class="price-old">M 800</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="product-card">
+      <div class="product-img">
+        <img src="https://images.unsplash.com/photo-1490725263030-1f0521cec8ec?w=400&q=80" alt="Plaid Throw" loading="lazy" />
+        <span class="product-badge">Trending</span>
+        <div class="product-actions">
+          <button class="action-btn" aria-label="Favourite">♡</button>
+          <button class="action-btn" aria-label="View">◎</button>
+        </div>
+      </div>
+      <div class="product-info">
+        <span class="category-tag">Throws</span>
+        <h4>Heritage Plaid Throw</h4>
+        <div class="product-price"><span class="price-current">M 720</span></div>
+      </div>
+    </article>
+
+    <article class="product-card">
+      <div class="product-img">
+        <img src="https://images.unsplash.com/photo-1586105251261-72a756497a11?w=400&q=80" alt="Faux Fur Blanket" loading="lazy" />
+        <div class="product-actions">
+          <button class="action-btn" aria-label="Favourite">♡</button>
+          <button class="action-btn" aria-label="View">◎</button>
+        </div>
+      </div>
+      <div class="product-info">
+        <span class="category-tag">Luxury</span>
+        <h4>Faux Fur Cloud Blanket</h4>
+        <div class="product-price"><span class="price-current">M 1,100</span></div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- COZY BANNER -->
+<div class="cozy-banner">
+  <div>
+    <span class="section-label" style="color:var(--gold);">Our Promise</span>
+    <h2 style="color:#fff; margin-bottom:16px;">Comfort is Never an Afterthought</h2>
+    <p style="color:rgba(255,255,255,0.65); margin-bottom:28px; font-size:0.95rem;">Every Fluff &amp; Snuggles product passes a strict softness test before reaching you. We believe your home should feel as good as it looks.</p>
+    <ul style="list-style:none; color:rgba(255,255,255,0.75); font-size:0.88rem;">
+      <li style="margin-bottom:10px; display:flex; gap:10px;"><span style="color:var(--gold);">✓</span> 100% natural and premium synthetic fibres</li>
+      <li style="margin-bottom:10px; display:flex; gap:10px;"><span style="color:var(--gold);">✓</span> Machine-washable and durable</li>
+      <li style="margin-bottom:10px; display:flex; gap:10px;"><span style="color:var(--gold);">✓</span> Available in curated colour palettes</li>
+      <li style="margin-bottom:10px; display:flex; gap:10px;"><span style="color:var(--gold);">✓</span> Custom sizes available via Made-To-Order</li>
+    </ul>
+  </div>
+  <div>
+    <img src="https://images.unsplash.com/photo-1616046229478-9901c5536a45?w=600&q=80" alt="Cozy bedroom" loading="lazy" style="width:100%; height:380px; object-fit:cover;" />
+  </div>
+</div>
+
+<!-- CUSHIONS SECTION -->
+<section style="padding:var(--section-pad); background:var(--soft-pink);" id="cushions">
+  <div class="section-header">
+    <span class="section-label">Best Sellers</span>
+    <h2>Cushions &amp; Pillows</h2>
+    <div class="divider"></div>
+  </div>
+
+  <div class="fluff-grid">
+    <article class="product-card">
+      <div class="product-img">
+        <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?w=400&q=80" alt="Velvet Cushion" loading="lazy" />
+        <span class="product-badge">New</span>
+        <div class="product-actions">
+          <button class="action-btn" aria-label="Favourite">♡</button>
+          <button class="action-btn" aria-label="View">◎</button>
+        </div>
+      </div>
+      <div class="product-info">
+        <span class="category-tag">Cushions</span>
+        <h4>Velvet Cloud Cushion</h4>
+        <div class="product-price"><span class="price-current">M 280</span></div>
+      </div>
+    </article>
+
+    <article class="product-card">
+      <div class="product-img">
+        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&q=80" alt="Linen Pillow" loading="lazy" />
+        <div class="product-actions">
+          <button class="action-btn" aria-label="Favourite">♡</button>
+          <button class="action-btn" aria-label="View">◎</button>
+        </div>
+      </div>
+      <div class="product-info">
+        <span class="category-tag">Pillows</span>
+        <h4>Stonewash Linen Pillow</h4>
+        <div class="product-price">
+          <span class="price-current">M 220</span>
+          <span class="price-old">M 300</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="product-card">
+      <div class="product-img">
+        <img src="https://images.unsplash.com/photo-1567016526105-22da7c13161a?w=400&q=80" alt="Embroidered Cushion" loading="lazy" />
+        <span class="product-badge">Handmade</span>
+        <div class="product-actions">
+          <button class="action-btn" aria-label="Favourite">♡</button>
+          <button class="action-btn" aria-label="View">◎</button>
+        </div>
+      </div>
+      <div class="product-info">
+        <span class="category-tag">Cushions</span>
+        <h4>Embroidered Accent Cushion</h4>
+        <div class="product-price"><span class="price-current">M 380</span></div>
+      </div>
+    </article>
+
+    <article class="product-card">
+      <div class="product-img">
+        <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=400&q=80" alt="Cushion Set" loading="lazy" />
+        <span class="product-badge">Set</span>
+        <div class="product-actions">
+          <button class="action-btn" aria-label="Favourite">♡</button>
+          <button class="action-btn" aria-label="View">◎</button>
+        </div>
+      </div>
+      <div class="product-info">
+        <span class="category-tag">Cushion Set</span>
+        <h4>Luxury Cushion Set of 4</h4>
+        <div class="product-price">
+          <span class="price-current">M 950</span>
+          <span class="price-old">M 1,200</span>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- RUGS & BEDDING MINI SECTIONS -->
+<section style="padding:var(--section-pad); background:var(--warm-white);" id="rugs">
+  <div class="section-header">
+    <span class="section-label">New In</span>
+    <h2>Rugs &amp; Bedding</h2>
+    <div class="divider"></div>
+  </div>
+
+  <div class="fluff-grid" id="bedding">
+    <article class="product-card">
+      <div class="product-img">
+        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=400&q=80" alt="Area Rug" loading="lazy" />
+        <span class="product-badge">New</span>
+        <div class="product-actions">
+          <button class="action-btn" aria-label="Favourite">♡</button>
+          <button class="action-btn" aria-label="View">◎</button>
+        </div>
+      </div>
+      <div class="product-info">
+        <span class="category-tag">Rugs</span>
+        <h4>Jute Weave Area Rug</h4>
+        <div class="product-price"><span class="price-current">M 1,450</span></div>
+      </div>
+    </article>
+
+    <article class="product-card">
+      <div class="product-img">
+        <img src="https://images.unsplash.com/photo-1540518614846-7eded433c457?w=400&q=80" alt="Duvet" loading="lazy" />
+        <span class="product-badge">Sale</span>
+        <div class="product-actions">
+          <button class="action-btn" aria-label="Favourite">♡</button>
+          <button class="action-btn" aria-label="View">◎</button>
+        </div>
+      </div>
+      <div class="product-info">
+        <span class="category-tag">Bedding</span>
+        <h4>Egyptian Cotton Duvet Set</h4>
+        <div class="product-price">
+          <span class="price-current">M 1,800</span>
+          <span class="price-old">M 2,400</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="product-card">
+      <div class="product-img">
+        <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=400&q=80" alt="Rug" loading="lazy" />
+        <div class="product-actions">
+          <button class="action-btn" aria-label="Favourite">♡</button>
+          <button class="action-btn" aria-label="View">◎</button>
+        </div>
+      </div>
+      <div class="product-info">
+        <span class="category-tag">Rugs</span>
+        <h4>Moroccan Pattern Rug</h4>
+        <div class="product-price"><span class="price-current">M 2,200</span></div>
+      </div>
+    </article>
+
+    <article class="product-card">
+      <div class="product-img">
+        <img src="https://images.unsplash.com/photo-1616046229478-9901c5536a45?w=400&q=80" alt="Bedding set" loading="lazy" />
+        <span class="product-badge">New</span>
+        <div class="product-actions">
+          <button class="action-btn" aria-label="Favourite">♡</button>
+          <button class="action-btn" aria-label="View">◎</button>
+        </div>
+      </div>
+      <div class="product-info">
+        <span class="category-tag">Bedding</span>
+        <h4>Bamboo Fitted Sheet Set</h4>
+        <div class="product-price"><span class="price-current">M 980</span></div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <span class="logo-main">Joy in A Box</span>
+      <span class="logo-sub">Home Décor &amp; Lifestyle</span>
+      <p>Bringing joy into every corner of your home. Premium, thoughtfully crafted décor inspired by Basotho beauty and modern elegance.</p>
+      <div class="social-links">
+        <a href="#" class="social-link">📷</a>
+        <a href="#" class="social-link">f</a>
+        <a href="#" class="social-link">P</a>
+        <a href="#" class="social-link">T</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Shop</h4>
+      <ul>
+        <li><a href="decor.html">Home Décor</a></li>
+        <li><a href="fluff-snuggles.html">Fluff &amp; Snuggles</a></li>
+        <li><a href="made-to-order.html">Made-To-Order</a></li>
+        <li><a href="#">New Arrivals</a></li>
+        <li><a href="#">Sale</a></li>
+      </ul>
+    </div>
+    <div class="footer-col footer-contact">
+      <h4>Contact</h4>
+      <p>📍  Maseru 100, Lesotho</p>
+      <p>📞 +266 5634 6784</p>
+      <p>✉️ tholoana@gmail.com</p>
+      <p>🕐 Mon–Sat: 10am – 6pm</p>
+    </div>
+    <div class="footer-col">
+      <h4>Help</h4>
+      <ul>
+        <li><a href="contact.html">About Us</a></li>
+        <li><a href="contact.html#contact">Contact Us</a></li>
+        <li><a href="#">Shipping Policy</a></li>
+        <li><a href="#">Returns</a></li>
+        <li><a href="#">FAQs</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 Joy in A Box. All Rights Reserved.</p>
+    <div class="footer-payments">
+      <span class="payment-badge">Visa</span>
+      <span class="payment-badge">Mastercard</span>
+      <span class="payment-badge">EFT</span>
+      <span class="payment-badge">M-Pesa</span>
+    </div>
+  </div>
+</footer>
+
+<div class="float-buttons">
+
+  <button class="float-btn float-totop" id="scrollTop" aria-label="Scroll to top">
+    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+</div>
+
+<script>
+  document.getElementById('scrollTop').addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+  document.getElementById('hamburger').addEventListener('click', () => document.getElementById('mobileMenu').classList.add('open'));
+  document.getElementById('mobileClose').addEventListener('click', () => document.getElementById('mobileMenu').classList.remove('open'));
+</script>
+</body>
+</html>
